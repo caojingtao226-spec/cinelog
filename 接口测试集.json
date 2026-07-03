@@ -1,0 +1,4340 @@
+{
+  "apifoxProject": "1.0.0",
+  "$schema": {
+    "app": "apifox",
+    "type": "project",
+    "version": "1.2.0"
+  },
+  "info": {
+    "name": "cinelog",
+    "description": "",
+    "mockRule": {
+      "rules": [],
+      "enableSystemRule": true
+    }
+  },
+  "projectSetting": {
+    "id": "8582634",
+    "auth": {},
+    "securityScheme": {},
+    "gateway": [],
+    "language": "zh-CN",
+    "apiStatuses": [
+      "developing",
+      "testing",
+      "released",
+      "deprecated"
+    ],
+    "mockSettings": {},
+    "preProcessors": [],
+    "postProcessors": [],
+    "advancedSettings": {
+      "allowAutomationWriteAutomationCreatedSprintBranch": true,
+      "enableJsonc": false,
+      "enableBigint": false,
+      "responseValidate": true,
+      "enableTestScenarioSetting": false,
+      "enableYAPICompatScript": false,
+      "isDefaultUrlEncoding": 2,
+      "publishedDocUrlRules": {
+        "defaultRule": "RESOURCE_KEY_ONLY",
+        "resourceKeyStandard": "NEW"
+      }
+    },
+    "initialDisabledMockIds": [],
+    "servers": [
+      {
+        "id": "default",
+        "name": "默认服务",
+        "moduleId": 8123031
+      }
+    ],
+    "cloudMock": {
+      "enable": false,
+      "security": "free",
+      "tokenKey": "apifoxToken",
+      "isCreatedAutomaticallyByDefaultConfigFromAdmin": true
+    }
+  },
+  "apiCollection": [
+    {
+      "name": "根目录",
+      "id": 90053852,
+      "auth": {},
+      "securityScheme": {},
+      "parentId": 0,
+      "serverId": "",
+      "description": "",
+      "identityPattern": {
+        "httpApi": {
+          "type": "methodAndPath",
+          "bodyType": "",
+          "fields": []
+        }
+      },
+      "shareSettings": {},
+      "visibility": "SHARED",
+      "moduleId": 8123031,
+      "preProcessors": [
+        {
+          "id": "inheritProcessors",
+          "type": "inheritProcessors",
+          "data": {}
+        }
+      ],
+      "postProcessors": [
+        {
+          "id": "inheritProcessors",
+          "type": "inheritProcessors",
+          "data": {}
+        }
+      ],
+      "inheritPostProcessors": {},
+      "inheritPreProcessors": {},
+      "items": [
+        {
+          "name": "UserController",
+          "id": 90053876,
+          "auth": {},
+          "securityScheme": {},
+          "parentId": 0,
+          "serverId": "",
+          "description": "",
+          "identityPattern": {
+            "httpApi": {
+              "type": "inherit",
+              "bodyType": "",
+              "fields": []
+            }
+          },
+          "shareSettings": {},
+          "visibility": "INHERITED",
+          "moduleId": 8123031,
+          "preProcessors": [
+            {
+              "id": "inheritProcessors",
+              "type": "inheritProcessors",
+              "data": {}
+            }
+          ],
+          "postProcessors": [
+            {
+              "id": "inheritProcessors",
+              "type": "inheritProcessors",
+              "data": {}
+            }
+          ],
+          "inheritPostProcessors": {},
+          "inheritPreProcessors": {},
+          "items": [
+            {
+              "name": "list",
+              "api": {
+                "id": "482302856",
+                "method": "get",
+                "path": "/api/users",
+                "parameters": {
+                  "path": [],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "128709374",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091216"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": [\n    {\n      \"id\": 0,\n      \"username\": \"\",\n      \"password\": \"\",\n      \"email\": \"\",\n      \"nickname\": \"\",\n      \"avatar\": \"\",\n      \"role\": 0,\n      \"createTime\": \"\",\n      \"updateTime\": \"\"\n    }\n  ]\n}",
+                    "responseId": "128709374"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": [\n    {\n      \"id\": 0,\n      \"username\": \"\",\n      \"password\": \"\",\n      \"email\": \"\",\n      \"nickname\": \"\",\n      \"avatar\": \"\",\n      \"role\": 0,\n      \"createTime\": \"\",\n      \"updateTime\": \"\"\n    }\n  ]\n}",
+                    "responseId": "128709374"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 0,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "getById",
+              "api": {
+                "id": "482302857",
+                "method": "get",
+                "path": "/api/users/{id}",
+                "parameters": {
+                  "path": [
+                    {
+                      "id": "id#0",
+                      "name": "id",
+                      "required": true,
+                      "description": "",
+                      "type": "string"
+                    }
+                  ],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "137695512",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091217"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": {\n    \"id\": 0,\n    \"username\": \"\",\n    \"password\": \"\",\n    \"email\": \"\",\n    \"nickname\": \"\",\n    \"avatar\": \"\",\n    \"role\": 0,\n    \"createTime\": \"\",\n    \"updateTime\": \"\"\n  }\n}",
+                    "responseId": "137695512"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": {\n    \"id\": 0,\n    \"username\": \"\",\n    \"password\": \"\",\n    \"email\": \"\",\n    \"nickname\": \"\",\n    \"avatar\": \"\",\n    \"role\": 0,\n    \"createTime\": \"\",\n    \"updateTime\": \"\"\n  }\n}",
+                    "responseId": "137695512"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 6,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "save",
+              "api": {
+                "id": "482302858",
+                "method": "post",
+                "path": "/api/users",
+                "parameters": {
+                  "path": [],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "169805831",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091218"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "169805831"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "169805831"
+                  }
+                ],
+                "requestBody": {
+                  "type": "application/json",
+                  "parameters": [],
+                  "jsonSchema": {
+                    "$ref": "#/definitions/291091215",
+                    "description": ""
+                  },
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 12,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "update",
+              "api": {
+                "id": "482302859",
+                "method": "put",
+                "path": "/api/users",
+                "parameters": {
+                  "path": [],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "149626203",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091218"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "149626203"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "149626203"
+                  }
+                ],
+                "requestBody": {
+                  "type": "application/json",
+                  "parameters": [],
+                  "jsonSchema": {
+                    "$ref": "#/definitions/291091215",
+                    "description": ""
+                  },
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 18,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "delete",
+              "api": {
+                "id": "482302860",
+                "method": "delete",
+                "path": "/api/users/{id}",
+                "parameters": {
+                  "path": [
+                    {
+                      "id": "id#0",
+                      "name": "id",
+                      "required": true,
+                      "description": "",
+                      "type": "string"
+                    }
+                  ],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "160256354",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091218"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "160256354"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "160256354"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 24,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            }
+          ]
+        },
+        {
+          "name": "AuthController",
+          "id": 90053882,
+          "auth": {},
+          "securityScheme": {},
+          "parentId": 0,
+          "serverId": "",
+          "description": "",
+          "identityPattern": {
+            "httpApi": {
+              "type": "inherit",
+              "bodyType": "",
+              "fields": []
+            }
+          },
+          "shareSettings": {},
+          "visibility": "INHERITED",
+          "moduleId": 8123031,
+          "preProcessors": [
+            {
+              "id": "inheritProcessors",
+              "type": "inheritProcessors",
+              "data": {}
+            }
+          ],
+          "postProcessors": [
+            {
+              "id": "inheritProcessors",
+              "type": "inheritProcessors",
+              "data": {}
+            }
+          ],
+          "inheritPostProcessors": {},
+          "inheritPreProcessors": {},
+          "items": [
+            {
+              "name": "register",
+              "api": {
+                "id": "482302872",
+                "method": "post",
+                "path": "/api/auth/register",
+                "parameters": {
+                  "path": [],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "137600137",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091229"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": \"\"\n}",
+                    "responseId": "137600137"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": \"\"\n}",
+                    "responseId": "137600137"
+                  }
+                ],
+                "requestBody": {
+                  "type": "application/json",
+                  "parameters": [],
+                  "jsonSchema": {
+                    "$ref": "#/definitions/291091230",
+                    "description": ""
+                  },
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 0,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "login",
+              "api": {
+                "id": "482302873",
+                "method": "post",
+                "path": "/api/auth/login",
+                "parameters": {
+                  "path": [],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "145304581",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091232"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": {\n    \"userId\": 0,\n    \"username\": \"\",\n    \"nickname\": \"\",\n    \"role\": 0,\n    \"token\": \"\"\n  }\n}",
+                    "responseId": "145304581"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": {\n    \"userId\": 0,\n    \"username\": \"\",\n    \"nickname\": \"\",\n    \"role\": 0,\n    \"token\": \"\"\n  }\n}",
+                    "responseId": "145304581"
+                  }
+                ],
+                "requestBody": {
+                  "type": "application/json",
+                  "parameters": [],
+                  "jsonSchema": {
+                    "$ref": "#/definitions/291091233",
+                    "description": ""
+                  },
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 6,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            }
+          ]
+        },
+        {
+          "name": "CategoryController",
+          "id": 90053883,
+          "auth": {},
+          "securityScheme": {},
+          "parentId": 0,
+          "serverId": "",
+          "description": "",
+          "identityPattern": {
+            "httpApi": {
+              "type": "inherit",
+              "bodyType": "",
+              "fields": []
+            }
+          },
+          "shareSettings": {},
+          "visibility": "INHERITED",
+          "moduleId": 8123031,
+          "preProcessors": [
+            {
+              "id": "inheritProcessors",
+              "type": "inheritProcessors",
+              "data": {}
+            }
+          ],
+          "postProcessors": [
+            {
+              "id": "inheritProcessors",
+              "type": "inheritProcessors",
+              "data": {}
+            }
+          ],
+          "inheritPostProcessors": {},
+          "inheritPreProcessors": {},
+          "items": [
+            {
+              "name": "list",
+              "api": {
+                "id": "482302874",
+                "method": "get",
+                "path": "/api/categories",
+                "parameters": {
+                  "path": [],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "124311471",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091235"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": [\n    {\n      \"id\": 0,\n      \"name\": \"\",\n      \"description\": \"\",\n      \"createTime\": \"\"\n    }\n  ]\n}",
+                    "responseId": "124311471"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": [\n    {\n      \"id\": 0,\n      \"name\": \"\",\n      \"description\": \"\",\n      \"createTime\": \"\"\n    }\n  ]\n}",
+                    "responseId": "124311471"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 0,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "getById",
+              "api": {
+                "id": "482302875",
+                "method": "get",
+                "path": "/api/categories/{id}",
+                "parameters": {
+                  "path": [
+                    {
+                      "id": "id#0",
+                      "name": "id",
+                      "required": true,
+                      "description": "",
+                      "type": "string"
+                    }
+                  ],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "171455957",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091236"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": {\n    \"id\": 0,\n    \"name\": \"\",\n    \"description\": \"\",\n    \"createTime\": \"\"\n  }\n}",
+                    "responseId": "171455957"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": {\n    \"id\": 0,\n    \"name\": \"\",\n    \"description\": \"\",\n    \"createTime\": \"\"\n  }\n}",
+                    "responseId": "171455957"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 6,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "save",
+              "api": {
+                "id": "482302876",
+                "method": "post",
+                "path": "/api/categories",
+                "parameters": {
+                  "path": [],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "138781486",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091218"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "138781486"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "138781486"
+                  }
+                ],
+                "requestBody": {
+                  "type": "application/json",
+                  "parameters": [],
+                  "jsonSchema": {
+                    "$ref": "#/definitions/291091234",
+                    "description": ""
+                  },
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 12,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "update",
+              "api": {
+                "id": "482302877",
+                "method": "put",
+                "path": "/api/categories",
+                "parameters": {
+                  "path": [],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "170989720",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091218"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "170989720"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "170989720"
+                  }
+                ],
+                "requestBody": {
+                  "type": "application/json",
+                  "parameters": [],
+                  "jsonSchema": {
+                    "$ref": "#/definitions/291091234",
+                    "description": ""
+                  },
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 18,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "delete",
+              "api": {
+                "id": "482302878",
+                "method": "delete",
+                "path": "/api/categories/{id}",
+                "parameters": {
+                  "path": [
+                    {
+                      "id": "id#0",
+                      "name": "id",
+                      "required": true,
+                      "description": "",
+                      "type": "string"
+                    }
+                  ],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "144892497",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091218"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "144892497"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "144892497"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 24,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            }
+          ]
+        },
+        {
+          "name": "FavoriteController",
+          "id": 90053885,
+          "auth": {},
+          "securityScheme": {},
+          "parentId": 0,
+          "serverId": "",
+          "description": "",
+          "identityPattern": {
+            "httpApi": {
+              "type": "inherit",
+              "bodyType": "",
+              "fields": []
+            }
+          },
+          "shareSettings": {},
+          "visibility": "INHERITED",
+          "moduleId": 8123031,
+          "preProcessors": [
+            {
+              "id": "inheritProcessors",
+              "type": "inheritProcessors",
+              "data": {}
+            }
+          ],
+          "postProcessors": [
+            {
+              "id": "inheritProcessors",
+              "type": "inheritProcessors",
+              "data": {}
+            }
+          ],
+          "inheritPostProcessors": {},
+          "inheritPreProcessors": {},
+          "items": [
+            {
+              "name": "list",
+              "api": {
+                "id": "482302879",
+                "method": "get",
+                "path": "/api/favorites",
+                "parameters": {
+                  "path": [],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "149307027",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091239"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": [\n    {\n      \"id\": 0,\n      \"userId\": 0,\n      \"movieId\": 0,\n      \"createTime\": \"\"\n    }\n  ]\n}",
+                    "responseId": "149307027"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": [\n    {\n      \"id\": 0,\n      \"userId\": 0,\n      \"movieId\": 0,\n      \"createTime\": \"\"\n    }\n  ]\n}",
+                    "responseId": "149307027"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 0,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "getById",
+              "api": {
+                "id": "482302880",
+                "method": "get",
+                "path": "/api/favorites/{id}",
+                "parameters": {
+                  "path": [
+                    {
+                      "id": "id#0",
+                      "name": "id",
+                      "required": true,
+                      "description": "",
+                      "type": "string"
+                    }
+                  ],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "139793997",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091240"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": {\n    \"id\": 0,\n    \"userId\": 0,\n    \"movieId\": 0,\n    \"createTime\": \"\"\n  }\n}",
+                    "responseId": "139793997"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": {\n    \"id\": 0,\n    \"userId\": 0,\n    \"movieId\": 0,\n    \"createTime\": \"\"\n  }\n}",
+                    "responseId": "139793997"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 6,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "save",
+              "api": {
+                "id": "482302881",
+                "method": "post",
+                "path": "/api/favorites",
+                "parameters": {
+                  "path": [],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "156967086",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091218"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "156967086"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "156967086"
+                  }
+                ],
+                "requestBody": {
+                  "type": "application/json",
+                  "parameters": [],
+                  "jsonSchema": {
+                    "$ref": "#/definitions/291091238",
+                    "description": ""
+                  },
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 12,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "delete",
+              "api": {
+                "id": "482302882",
+                "method": "delete",
+                "path": "/api/favorites/{id}",
+                "parameters": {
+                  "path": [
+                    {
+                      "id": "id#0",
+                      "name": "id",
+                      "required": true,
+                      "description": "",
+                      "type": "string"
+                    }
+                  ],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "141360886",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091218"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "141360886"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "141360886"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 18,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            }
+          ]
+        },
+        {
+          "name": "MovieController",
+          "id": 90053886,
+          "auth": {},
+          "securityScheme": {},
+          "parentId": 0,
+          "serverId": "",
+          "description": "",
+          "identityPattern": {
+            "httpApi": {
+              "type": "inherit",
+              "bodyType": "",
+              "fields": []
+            }
+          },
+          "shareSettings": {},
+          "visibility": "INHERITED",
+          "moduleId": 8123031,
+          "preProcessors": [
+            {
+              "id": "inheritProcessors",
+              "type": "inheritProcessors",
+              "data": {}
+            }
+          ],
+          "postProcessors": [
+            {
+              "id": "inheritProcessors",
+              "type": "inheritProcessors",
+              "data": {}
+            }
+          ],
+          "inheritPostProcessors": {},
+          "inheritPreProcessors": {},
+          "items": [
+            {
+              "name": "list",
+              "api": {
+                "id": "482302884",
+                "method": "get",
+                "path": "/api/movies",
+                "parameters": {
+                  "path": [],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "104544247",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091243"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": [\n    {\n      \"\": {}\n    }\n  ]\n}",
+                    "responseId": "104544247"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": [\n    {\n      \"\": {}\n    }\n  ]\n}",
+                    "responseId": "104544247"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 0,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "getHotMovies",
+              "api": {
+                "id": "482302885",
+                "method": "get",
+                "path": "/api/movies/hot",
+                "parameters": {
+                  "path": [],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "137338362",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091243"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": [\n    {\n      \"\": {}\n    }\n  ]\n}",
+                    "responseId": "137338362"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": [\n    {\n      \"\": {}\n    }\n  ]\n}",
+                    "responseId": "137338362"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 6,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "search",
+              "api": {
+                "id": "482302886",
+                "method": "get",
+                "path": "/api/movies/search",
+                "parameters": {
+                  "path": [],
+                  "query": [
+                    {
+                      "name": "keyword",
+                      "required": true,
+                      "description": "",
+                      "type": "string",
+                      "id": "XCZZXw7spQ"
+                    }
+                  ],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "133101105",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091243"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": [\n    {\n      \"\": {}\n    }\n  ]\n}",
+                    "responseId": "133101105"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": [\n    {\n      \"\": {}\n    }\n  ]\n}",
+                    "responseId": "133101105"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 12,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "getById",
+              "api": {
+                "id": "482302887",
+                "method": "get",
+                "path": "/api/movies/{id}",
+                "parameters": {
+                  "path": [
+                    {
+                      "id": "id#0",
+                      "name": "id",
+                      "required": true,
+                      "description": "",
+                      "type": "string"
+                    }
+                  ],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "168092234",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091245"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": {\n    \"\": {}\n  }\n}",
+                    "responseId": "168092234"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": {\n    \"\": {}\n  }\n}",
+                    "responseId": "168092234"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 18,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "addMovie",
+              "api": {
+                "id": "482302888",
+                "method": "post",
+                "path": "/api/movies/admin/add",
+                "parameters": {
+                  "path": [],
+                  "query": [
+                    {
+                      "name": "title",
+                      "required": true,
+                      "description": "",
+                      "type": "string",
+                      "id": "rxn8L0mpuK"
+                    },
+                    {
+                      "name": "director",
+                      "required": true,
+                      "description": "",
+                      "type": "string",
+                      "id": "9Q1D6QIuJS"
+                    },
+                    {
+                      "name": "year",
+                      "required": true,
+                      "description": "",
+                      "type": "integer",
+                      "id": "5k8VAtfZ1k"
+                    },
+                    {
+                      "name": "rating",
+                      "required": false,
+                      "description": "",
+                      "type": "string",
+                      "id": "AihSXNSV4f"
+                    },
+                    {
+                      "name": "categoryIds",
+                      "required": true,
+                      "description": "",
+                      "type": "string",
+                      "id": "Gwdbqns4pk"
+                    },
+                    {
+                      "name": "description",
+                      "required": true,
+                      "description": "",
+                      "type": "string",
+                      "id": "HH2wSSQiIa"
+                    }
+                  ],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "155039125",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091229"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": \"\"\n}",
+                    "responseId": "155039125"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": \"\"\n}",
+                    "responseId": "155039125"
+                  }
+                ],
+                "requestBody": {
+                  "type": "multipart/form-data",
+                  "parameters": [
+                    {
+                      "id": -734960957,
+                      "name": "file",
+                      "type": "file",
+                      "required": false,
+                      "description": ""
+                    }
+                  ],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 24,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "save",
+              "api": {
+                "id": "482302889",
+                "method": "post",
+                "path": "/api/movies",
+                "parameters": {
+                  "path": [],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "136136895",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091218"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "136136895"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "136136895"
+                  }
+                ],
+                "requestBody": {
+                  "type": "application/json",
+                  "parameters": [],
+                  "jsonSchema": {
+                    "$ref": "#/definitions/291091246",
+                    "description": ""
+                  },
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 30,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "update",
+              "api": {
+                "id": "482302890",
+                "method": "put",
+                "path": "/api/movies",
+                "parameters": {
+                  "path": [],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "178775454",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091218"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "178775454"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "178775454"
+                  }
+                ],
+                "requestBody": {
+                  "type": "application/json",
+                  "parameters": [],
+                  "jsonSchema": {
+                    "$ref": "#/definitions/291091246",
+                    "description": ""
+                  },
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 36,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "delete",
+              "api": {
+                "id": "482302891",
+                "method": "delete",
+                "path": "/api/movies/{id}",
+                "parameters": {
+                  "path": [
+                    {
+                      "id": "id#0",
+                      "name": "id",
+                      "required": true,
+                      "description": "",
+                      "type": "string"
+                    }
+                  ],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "103810317",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091218"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "103810317"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "103810317"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 42,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "updatePoster",
+              "api": {
+                "id": "482302892",
+                "method": "put",
+                "path": "/api/movies/{id}/poster",
+                "parameters": {
+                  "path": [
+                    {
+                      "id": "id#0",
+                      "name": "id",
+                      "required": true,
+                      "description": "",
+                      "type": "string"
+                    }
+                  ],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "131709010",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091229"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": \"\"\n}",
+                    "responseId": "131709010"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": \"\"\n}",
+                    "responseId": "131709010"
+                  }
+                ],
+                "requestBody": {
+                  "type": "multipart/form-data",
+                  "parameters": [
+                    {
+                      "id": -734960957,
+                      "name": "file",
+                      "type": "file",
+                      "required": false,
+                      "description": ""
+                    }
+                  ],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 48,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            }
+          ]
+        },
+        {
+          "name": "ReviewController",
+          "id": 90053888,
+          "auth": {},
+          "securityScheme": {},
+          "parentId": 0,
+          "serverId": "",
+          "description": "",
+          "identityPattern": {
+            "httpApi": {
+              "type": "inherit",
+              "bodyType": "",
+              "fields": []
+            }
+          },
+          "shareSettings": {},
+          "visibility": "INHERITED",
+          "moduleId": 8123031,
+          "preProcessors": [
+            {
+              "id": "inheritProcessors",
+              "type": "inheritProcessors",
+              "data": {}
+            }
+          ],
+          "postProcessors": [
+            {
+              "id": "inheritProcessors",
+              "type": "inheritProcessors",
+              "data": {}
+            }
+          ],
+          "inheritPostProcessors": {},
+          "inheritPreProcessors": {},
+          "items": [
+            {
+              "name": "list",
+              "api": {
+                "id": "482302899",
+                "method": "get",
+                "path": "/api/reviews",
+                "parameters": {
+                  "path": [],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "143496852",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091259"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": [\n    {\n      \"id\": 0,\n      \"userId\": 0,\n      \"movieId\": 0,\n      \"rating\": 0,\n      \"content\": \"\",\n      \"createTime\": \"\",\n      \"updateTime\": \"\"\n    }\n  ]\n}",
+                    "responseId": "143496852"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": [\n    {\n      \"id\": 0,\n      \"userId\": 0,\n      \"movieId\": 0,\n      \"rating\": 0,\n      \"content\": \"\",\n      \"createTime\": \"\",\n      \"updateTime\": \"\"\n    }\n  ]\n}",
+                    "responseId": "143496852"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 0,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "getById",
+              "api": {
+                "id": "482302900",
+                "method": "get",
+                "path": "/api/reviews/{id}",
+                "parameters": {
+                  "path": [
+                    {
+                      "id": "id#0",
+                      "name": "id",
+                      "required": true,
+                      "description": "",
+                      "type": "string"
+                    }
+                  ],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "187120198",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091260"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": {\n    \"id\": 0,\n    \"userId\": 0,\n    \"movieId\": 0,\n    \"rating\": 0,\n    \"content\": \"\",\n    \"createTime\": \"\",\n    \"updateTime\": \"\"\n  }\n}",
+                    "responseId": "187120198"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": {\n    \"id\": 0,\n    \"userId\": 0,\n    \"movieId\": 0,\n    \"rating\": 0,\n    \"content\": \"\",\n    \"createTime\": \"\",\n    \"updateTime\": \"\"\n  }\n}",
+                    "responseId": "187120198"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 6,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "getRatingDistribution",
+              "api": {
+                "id": "482302901",
+                "method": "get",
+                "path": "/api/reviews/{movieId}/ratings/distribution",
+                "parameters": {
+                  "path": [
+                    {
+                      "id": "movieId#0",
+                      "name": "movieId",
+                      "required": true,
+                      "description": "",
+                      "type": "string"
+                    }
+                  ],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "198679462",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091262"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": {\n    \"0\": 0\n  }\n}",
+                    "responseId": "198679462"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": {\n    \"0\": 0\n  }\n}",
+                    "responseId": "198679462"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 12,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "save",
+              "api": {
+                "id": "482302902",
+                "method": "post",
+                "path": "/api/reviews",
+                "parameters": {
+                  "path": [],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "103784837",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091218"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "103784837"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "103784837"
+                  }
+                ],
+                "requestBody": {
+                  "type": "application/json",
+                  "parameters": [],
+                  "jsonSchema": {
+                    "$ref": "#/definitions/291091258",
+                    "description": ""
+                  },
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 18,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "update",
+              "api": {
+                "id": "482302903",
+                "method": "put",
+                "path": "/api/reviews",
+                "parameters": {
+                  "path": [],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "156073587",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091218"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "156073587"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "156073587"
+                  }
+                ],
+                "requestBody": {
+                  "type": "application/json",
+                  "parameters": [],
+                  "jsonSchema": {
+                    "$ref": "#/definitions/291091258",
+                    "description": ""
+                  },
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 24,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "delete",
+              "api": {
+                "id": "482302904",
+                "method": "delete",
+                "path": "/api/reviews/{id}",
+                "parameters": {
+                  "path": [
+                    {
+                      "id": "id#0",
+                      "name": "id",
+                      "required": true,
+                      "description": "",
+                      "type": "string"
+                    }
+                  ],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "182687727",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091218"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "182687727"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": false\n}",
+                    "responseId": "182687727"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 30,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            }
+          ]
+        },
+        {
+          "name": "UploadController",
+          "id": 90053889,
+          "auth": {},
+          "securityScheme": {},
+          "parentId": 0,
+          "serverId": "",
+          "description": "",
+          "identityPattern": {
+            "httpApi": {
+              "type": "inherit",
+              "bodyType": "",
+              "fields": []
+            }
+          },
+          "shareSettings": {},
+          "visibility": "INHERITED",
+          "moduleId": 8123031,
+          "preProcessors": [
+            {
+              "id": "inheritProcessors",
+              "type": "inheritProcessors",
+              "data": {}
+            }
+          ],
+          "postProcessors": [
+            {
+              "id": "inheritProcessors",
+              "type": "inheritProcessors",
+              "data": {}
+            }
+          ],
+          "inheritPostProcessors": {},
+          "inheritPreProcessors": {},
+          "items": [
+            {
+              "name": "上传海报",
+              "api": {
+                "id": "482302905",
+                "method": "post",
+                "path": "/api/upload/poster",
+                "parameters": {
+                  "path": [],
+                  "query": [],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "126039663",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091264"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": {\n    \"\": \"\"\n  }\n}",
+                    "responseId": "126039663"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": {\n    \"\": \"\"\n  }\n}",
+                    "responseId": "126039663"
+                  }
+                ],
+                "requestBody": {
+                  "type": "multipart/form-data",
+                  "parameters": [
+                    {
+                      "id": -734960957,
+                      "name": "file",
+                      "type": "file",
+                      "required": false,
+                      "description": ""
+                    }
+                  ],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 0,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            },
+            {
+              "name": "删除海报",
+              "api": {
+                "id": "482302906",
+                "method": "delete",
+                "path": "/api/upload/poster",
+                "parameters": {
+                  "path": [],
+                  "query": [
+                    {
+                      "name": "url",
+                      "required": true,
+                      "description": "",
+                      "type": "string",
+                      "id": "U4qV1qe7st"
+                    }
+                  ],
+                  "cookie": [],
+                  "header": []
+                },
+                "auth": {},
+                "securityScheme": {},
+                "commonParameters": {},
+                "responses": [
+                  {
+                    "id": "120003765",
+                    "code": 200,
+                    "jsonSchema": {
+                      "$ref": "#/definitions/291091229"
+                    },
+                    "itemSchema": {},
+                    "contentType": "json"
+                  }
+                ],
+                "responseExamples": [
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": \"\"\n}",
+                    "responseId": "120003765"
+                  },
+                  {
+                    "name": "成功示例",
+                    "data": "{\n  \"code\": 0,\n  \"message\": \"\",\n  \"data\": \"\"\n}",
+                    "responseId": "120003765"
+                  }
+                ],
+                "requestBody": {
+                  "parameters": [],
+                  "oasExtensions": ""
+                },
+                "description": "",
+                "tags": [],
+                "status": "released",
+                "serverId": "",
+                "operationId": "",
+                "sourceUrl": "",
+                "ordering": 6,
+                "cases": [],
+                "mocks": [],
+                "customApiFields": "{}",
+                "advancedSettings": {
+                  "disabledSystemHeaders": {}
+                },
+                "mockScript": {},
+                "codeSamples": [],
+                "commonResponseStatus": {},
+                "responseChildren": [],
+                "visibility": "INHERITED",
+                "moduleId": 8123031,
+                "oasExtensions": "",
+                "type": "http",
+                "preProcessors": [],
+                "postProcessors": [],
+                "inheritPostProcessors": {},
+                "inheritPreProcessors": {}
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "socketCollection": [],
+  "docCollection": [],
+  "webSocketCollection": [],
+  "socketIOCollection": [],
+  "mcpClientCollection": [],
+  "responseCollection": [
+    {
+      "_databaseId": 9553432,
+      "updatedAt": "2026-07-03T13:30:18.000Z",
+      "id": 9553432,
+      "name": "根目录",
+      "type": "root",
+      "children": [],
+      "moduleId": 8123031,
+      "parentId": 0,
+      "ordering": [],
+      "items": []
+    }
+  ],
+  "schemaCollection": [
+    {
+      "id": 20351083,
+      "name": "根目录",
+      "visibility": "SHARED",
+      "moduleId": 8123031,
+      "items": [
+        {
+          "name": "Result«String»",
+          "displayName": "",
+          "id": "#/definitions/291091229",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "message": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "data": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                }
+              },
+              "x-apifox-orders": [
+                "code",
+                "message",
+                "data"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "RegisterDTO",
+          "displayName": "",
+          "id": "#/definitions/291091230",
+          "description": "com.cinelog.dto.RegisterDTO",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "username": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "password": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "email": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "nickname": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                }
+              },
+              "x-apifox-orders": [
+                "username",
+                "password",
+                "email",
+                "nickname"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "LoginResponseDTO",
+          "displayName": "",
+          "id": "#/definitions/291091231",
+          "description": "com.cinelog.dto.LoginResponseDTO",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "userId": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "username": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "nickname": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "role": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "token": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                }
+              },
+              "x-apifox-orders": [
+                "userId",
+                "username",
+                "nickname",
+                "role",
+                "token"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Result«LoginResponseDTO»",
+          "displayName": "",
+          "id": "#/definitions/291091232",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "message": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "data": {
+                  "$ref": "#/definitions/291091231",
+                  "description": ""
+                }
+              },
+              "x-apifox-orders": [
+                "code",
+                "message",
+                "data"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "LoginDTO",
+          "displayName": "",
+          "id": "#/definitions/291091233",
+          "description": "com.cinelog.dto.LoginDTO",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "username": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "password": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                }
+              },
+              "x-apifox-orders": [
+                "username",
+                "password"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "User",
+          "displayName": "",
+          "id": "#/definitions/291091215",
+          "description": "com.cinelog.entity.User",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "username": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "password": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "email": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "nickname": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "avatar": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "role": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "createTime": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "",
+                  "mock": {
+                    "mock": "@datetime"
+                  }
+                },
+                "updateTime": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "",
+                  "mock": {
+                    "mock": "@datetime"
+                  }
+                }
+              },
+              "x-apifox-orders": [
+                "id",
+                "username",
+                "password",
+                "email",
+                "nickname",
+                "avatar",
+                "role",
+                "createTime",
+                "updateTime"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Result«List«User»»",
+          "displayName": "",
+          "id": "#/definitions/291091216",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "message": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "data": {
+                  "type": [
+                    "array",
+                    "null"
+                  ],
+                  "items": {
+                    "$ref": "#/definitions/291091215",
+                    "description": "com.cinelog.entity.User"
+                  },
+                  "description": ""
+                }
+              },
+              "x-apifox-orders": [
+                "code",
+                "message",
+                "data"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Result«User»",
+          "displayName": "",
+          "id": "#/definitions/291091217",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "message": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "data": {
+                  "$ref": "#/definitions/291091215",
+                  "description": ""
+                }
+              },
+              "x-apifox-orders": [
+                "code",
+                "message",
+                "data"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Result«Boolean»",
+          "displayName": "",
+          "id": "#/definitions/291091218",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "message": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "data": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ],
+                  "description": ""
+                }
+              },
+              "x-apifox-orders": [
+                "code",
+                "message",
+                "data"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "key",
+          "displayName": "",
+          "id": "#/definitions/291091241",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {},
+              "x-apifox-orders": []
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Map«Object»",
+          "displayName": "",
+          "id": "#/definitions/291091242",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "key": {
+                  "$ref": "#/definitions/291091244"
+                }
+              },
+              "x-apifox-orders": [
+                "key"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Result«List«Map«Object»»»",
+          "displayName": "",
+          "id": "#/definitions/291091243",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "message": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "data": {
+                  "type": [
+                    "array",
+                    "null"
+                  ],
+                  "items": {
+                    "$ref": "#/definitions/291091242"
+                  },
+                  "description": ""
+                }
+              },
+              "x-apifox-orders": [
+                "code",
+                "message",
+                "data"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "key",
+          "displayName": "",
+          "id": "#/definitions/291091244",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {},
+              "x-apifox-orders": []
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Result«Map«Object»»",
+          "displayName": "",
+          "id": "#/definitions/291091245",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "message": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "data": {
+                  "$ref": "#/definitions/291091242",
+                  "description": ""
+                }
+              },
+              "x-apifox-orders": [
+                "code",
+                "message",
+                "data"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Movie",
+          "displayName": "",
+          "id": "#/definitions/291091246",
+          "description": "com.cinelog.entity.Movie",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "title": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "director": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "year": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "rating": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "poster": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "description": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "createTime": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "",
+                  "mock": {
+                    "mock": "@datetime"
+                  }
+                },
+                "updateTime": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "",
+                  "mock": {
+                    "mock": "@datetime"
+                  }
+                }
+              },
+              "x-apifox-orders": [
+                "id",
+                "title",
+                "director",
+                "year",
+                "rating",
+                "poster",
+                "description",
+                "createTime",
+                "updateTime"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Review",
+          "displayName": "",
+          "id": "#/definitions/291091258",
+          "description": "com.cinelog.entity.Review",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "userId": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "movieId": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "rating": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "content": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "createTime": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "",
+                  "mock": {
+                    "mock": "@datetime"
+                  }
+                },
+                "updateTime": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "",
+                  "mock": {
+                    "mock": "@datetime"
+                  }
+                }
+              },
+              "x-apifox-orders": [
+                "id",
+                "userId",
+                "movieId",
+                "rating",
+                "content",
+                "createTime",
+                "updateTime"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Result«List«Review»»",
+          "displayName": "",
+          "id": "#/definitions/291091259",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "message": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "data": {
+                  "type": [
+                    "array",
+                    "null"
+                  ],
+                  "items": {
+                    "$ref": "#/definitions/291091258",
+                    "description": "com.cinelog.entity.Review"
+                  },
+                  "description": ""
+                }
+              },
+              "x-apifox-orders": [
+                "code",
+                "message",
+                "data"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Result«Review»",
+          "displayName": "",
+          "id": "#/definitions/291091260",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "message": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "data": {
+                  "$ref": "#/definitions/291091258",
+                  "description": ""
+                }
+              },
+              "x-apifox-orders": [
+                "code",
+                "message",
+                "data"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Map«Integer»",
+          "displayName": "",
+          "id": "#/definitions/291091261",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "0": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              },
+              "x-apifox-orders": [
+                "0"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Result«Map«Integer»»",
+          "displayName": "",
+          "id": "#/definitions/291091262",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "message": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "data": {
+                  "$ref": "#/definitions/291091261",
+                  "description": ""
+                }
+              },
+              "x-apifox-orders": [
+                "code",
+                "message",
+                "data"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Map«String»",
+          "displayName": "",
+          "id": "#/definitions/291091263",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "key": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "x-apifox-orders": [
+                "key"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Result«Map«String»»",
+          "displayName": "",
+          "id": "#/definitions/291091264",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "message": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "data": {
+                  "$ref": "#/definitions/291091263",
+                  "description": ""
+                }
+              },
+              "x-apifox-orders": [
+                "code",
+                "message",
+                "data"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Category",
+          "displayName": "",
+          "id": "#/definitions/291091234",
+          "description": "com.cinelog.entity.Category",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "name": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "description": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "createTime": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "",
+                  "mock": {
+                    "mock": "@datetime"
+                  }
+                }
+              },
+              "x-apifox-orders": [
+                "id",
+                "name",
+                "description",
+                "createTime"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Result«List«Category»»",
+          "displayName": "",
+          "id": "#/definitions/291091235",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "message": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "data": {
+                  "type": [
+                    "array",
+                    "null"
+                  ],
+                  "items": {
+                    "$ref": "#/definitions/291091234",
+                    "description": "com.cinelog.entity.Category"
+                  },
+                  "description": ""
+                }
+              },
+              "x-apifox-orders": [
+                "code",
+                "message",
+                "data"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Result«Category»",
+          "displayName": "",
+          "id": "#/definitions/291091236",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "message": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "data": {
+                  "$ref": "#/definitions/291091234",
+                  "description": ""
+                }
+              },
+              "x-apifox-orders": [
+                "code",
+                "message",
+                "data"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Favorite",
+          "displayName": "",
+          "id": "#/definitions/291091238",
+          "description": "com.cinelog.entity.Favorite",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "userId": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "movieId": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "createTime": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "",
+                  "mock": {
+                    "mock": "@datetime"
+                  }
+                }
+              },
+              "x-apifox-orders": [
+                "id",
+                "userId",
+                "movieId",
+                "createTime"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Result«List«Favorite»»",
+          "displayName": "",
+          "id": "#/definitions/291091239",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "message": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "data": {
+                  "type": [
+                    "array",
+                    "null"
+                  ],
+                  "items": {
+                    "$ref": "#/definitions/291091238",
+                    "description": "com.cinelog.entity.Favorite"
+                  },
+                  "description": ""
+                }
+              },
+              "x-apifox-orders": [
+                "code",
+                "message",
+                "data"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        },
+        {
+          "name": "Result«Favorite»",
+          "displayName": "",
+          "id": "#/definitions/291091240",
+          "description": "",
+          "schema": {
+            "jsonSchema": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "message": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": ""
+                },
+                "data": {
+                  "$ref": "#/definitions/291091238",
+                  "description": ""
+                }
+              },
+              "x-apifox-orders": [
+                "code",
+                "message",
+                "data"
+              ]
+            }
+          },
+          "visibility": "INHERITED",
+          "moduleId": 8123031
+        }
+      ]
+    }
+  ],
+  "securitySchemeCollection": [
+    {
+      "id": 5086793,
+      "moduleId": 8123031,
+      "name": "根目录",
+      "items": [],
+      "ordering": []
+    }
+  ],
+  "oasComponentCollection": [],
+  "requestCollection": [
+    {
+      "name": "根目录",
+      "children": [],
+      "ordering": [
+        "requestFolder.9208399"
+      ],
+      "items": []
+    }
+  ],
+  "apiTestCaseCollection": [
+    {
+      "id": 0,
+      "name": "Root",
+      "children": [],
+      "items": []
+    }
+  ],
+  "testCaseReferences": [],
+  "environments": [],
+  "commonScripts": [],
+  "databaseConnections": [],
+  "globalVariables": [],
+  "commonParameters": null,
+  "customFunctions": [],
+  "projectTestCaseCategories": [
+    {
+      "id": 11759245,
+      "name": "正向",
+      "description": "有效的输入和正确的预期结果,代表典型的用法。"
+    },
+    {
+      "id": 11759246,
+      "name": "负向",
+      "description": "消极的、无效的输入,如缺少字段、错误的类型、不支持的方法等。"
+    },
+    {
+      "id": 11759247,
+      "name": "边界值",
+      "description": "极端或边缘条件,如最大字符串长度、空值、零、null等"
+    },
+    {
+      "id": 11759248,
+      "name": "安全性",
+      "description": "可能暴露API安全性风险的测试用例。"
+    },
+    {
+      "id": 11759249,
+      "name": "其他",
+      "description": "其他未归属的测试用例。"
+    }
+  ],
+  "projectTestCaseTags": [
+    {
+      "id": 56974082,
+      "name": "仅传必要字段",
+      "description": "仅发送具有有效值的必填字段,省略所有可选字段,以测试最小有效请求。"
+    },
+    {
+      "id": 56974083,
+      "name": "语义合法",
+      "description": "使用语法正确且在业务逻辑或域上下文中也有意义的值。"
+    },
+    {
+      "id": 56974084,
+      "name": "覆盖枚举组合",
+      "description": "对所有枚举型参数,应用正交设计系统地构建参数及其枚举值的测试用例组合,专用于测试枚举覆盖率"
+    },
+    {
+      "id": 56974085,
+      "name": "其他正向",
+      "description": "提供符合API规范的真实有效的输入,产生正确和预期的结果。"
+    },
+    {
+      "id": 56974086,
+      "name": "缺失必填字段",
+      "description": "在请求主体或参数中省略一个或多个必需字段。"
+    },
+    {
+      "id": 56974087,
+      "name": "无效值",
+      "description": "提供的值类型和格式正确,但在逻辑上对该字段无效。"
+    },
+    {
+      "id": 56974088,
+      "name": "类型错误",
+      "description": "使用数据类型不正确的值,例如发送字符串而不是整数。"
+    },
+    {
+      "id": 56974089,
+      "name": "格式错误",
+      "description": "以不正确的格式提供值,例如,错误的日期模式,格式错误的电子邮件地址。"
+    },
+    {
+      "id": 56974090,
+      "name": "语义非法",
+      "description": "使用语法正确且格式正确的值,这些值在逻辑上不可能或违反域规则。"
+    },
+    {
+      "id": 56974091,
+      "name": "其他负向",
+      "description": "提供无效或意外的输入,应触发错误处理或拒绝API。"
+    },
+    {
+      "id": 56974092,
+      "name": "Null",
+      "description": "必须是 JSON 字面量 `null`(不是空的,也不是 \"null\")。"
+    },
+    {
+      "id": 56974093,
+      "name": "零值",
+      "description": "必须是数字字面值0。"
+    },
+    {
+      "id": 56974094,
+      "name": "空值",
+      "description": "必须是\"\"。"
+    },
+    {
+      "id": 56974095,
+      "name": "极大值",
+      "description": "Max/min值 - 为数字或日期字段提供精确的最小值和最大值。"
+    },
+    {
+      "id": 56974096,
+      "name": "极小值",
+      "description": "Max/min值 - 为数字或日期字段提供精确的最小值和最大值。"
+    },
+    {
+      "id": 56974097,
+      "name": "超出最大边界值",
+      "description": "过长/过短字符串 - 提供超出允许的最小或最大边界的值。"
+    },
+    {
+      "id": 56974098,
+      "name": "超出最小边界值",
+      "description": "过长/过短字符串 - 提供超出允许的最小或最大边界的值。"
+    },
+    {
+      "id": 56974099,
+      "name": "字符串过长",
+      "description": "超出范围的值 - 提供大于允许的最大长度或小于要求的最小长度的字符串。"
+    },
+    {
+      "id": 56974100,
+      "name": "字符串过短",
+      "description": "超出范围的值 - 提供大于允许的最大长度或小于要求的最小长度的字符串。"
+    },
+    {
+      "id": 56974101,
+      "name": "对象级别授权缺失",
+      "description": "对象级别授权缺失 - 用户在没有适当授权的情况下访问或操作数据对象。"
+    },
+    {
+      "id": 56974102,
+      "name": "访问控制",
+      "description": "基于角色、权限或属性来限制用户能访问哪些资源、能执行哪些操作"
+    },
+    {
+      "id": 56974103,
+      "name": "认证失败",
+      "description": "认证失败 - 认证薄弱、配置错误或被绕过,导致未授权访问。"
+    },
+    {
+      "id": 56974104,
+      "name": "SQL注入",
+      "description": "在输入字段中插入恶意SQL代码,测试是否存在SQL注入漏洞。"
+    },
+    {
+      "id": 56974105,
+      "name": "XSS注入",
+      "description": "注入JavaScript或HTML标签来测试跨站点脚本漏洞。"
+    },
+    {
+      "id": 56974106,
+      "name": "模糊输入",
+      "description": "发送大型或随机生成的有效载荷,以测试输入的有效性和稳定性。"
+    },
+    {
+      "id": 56974107,
+      "name": "命令行注入",
+      "description": "将shell命令插入输入以测试命令执行漏洞。"
+    },
+    {
+      "id": 56974108,
+      "name": "JSON注入",
+      "description": "插入恶意或意外的JSON结构来测试解析和验证。"
+    },
+    {
+      "id": 56974109,
+      "name": "NoSQL注入",
+      "description": "提供NoSQL特定的恶意查询或操作符来测试注入漏洞。"
+    },
+    {
+      "id": 56974110,
+      "name": "其他",
+      "description": "其他未归属的测试用例。"
+    }
+  ],
+  "projectAssociations": [],
+  "moduleSettings": [
+    {
+      "id": "8123031",
+      "name": "默认模块",
+      "description": "",
+      "moduleVariables": [],
+      "openApiInfo": {}
+    }
+  ]
+}
